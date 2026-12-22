@@ -128,4 +128,4 @@ npm run dev     # usually http://localhost:5174
 
 ## Team
 
-**Team FAVS:** Aditya  · Sahil · Vishakh  . Farhan
+**Team FAVS:** Aditya Kumar · Sahil · Vishakh Anant
