@@ -4,7 +4,7 @@ A full-stack **MERN** (MongoDB, Express.js, React, Node.js) web application that
 
 Built by **Team FAVS**: Aditya Kumar, Sahil and Vishakh Anant.
 
-📑 **Project presentation:** [FAVS_PPT.pdf](FAVS_PPT.pdf)
+📑 **Project presentation:** [FAVS PPT.pdf](FAVS%20PPT.pdf)
 
 ---
 
